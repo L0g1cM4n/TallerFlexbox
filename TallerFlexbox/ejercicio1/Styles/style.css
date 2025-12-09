@@ -1,0 +1,30 @@
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: gray;
+
+}
+
+#lenguajes {
+    width: 115px;
+    gap: 15px;
+    display: flex;
+}
+
+a {
+    
+    background: grey;
+    padding: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+}

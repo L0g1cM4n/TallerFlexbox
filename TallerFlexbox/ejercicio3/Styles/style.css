@@ -1,0 +1,17 @@
+body {
+    background: #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 685px;
+}
+
+div{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background: #ccc7c7;
+    padding: 0 20px 10px;
+    width: 320px;
+    height: 175px;
+}
